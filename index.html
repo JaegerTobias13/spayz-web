@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spayz</title>
+<meta name="description" content="Spayz AG. Dedicated launch to orbit. Something big is coming.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#081522; --accent:#FF743D; --fg:#F5F2EC; --muted:#9AA7B4; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body {
+    background:var(--bg); color:var(--fg);
+    font-family:Poppins, system-ui, sans-serif;
+    display:flex; flex-direction:column; min-height:100vh;
+    padding:32px 24px;
+  }
+  header .mark { font-weight:700; font-size:28px; letter-spacing:-0.5px; }
+  header .mark span { color:var(--accent); }
+  main { flex:1; display:flex; flex-direction:column; justify-content:center; max-width:880px; }
+  h1 { font-weight:700; font-size:clamp(40px, 8vw, 88px); line-height:1.05; letter-spacing:-1.5px; }
+  h1 span { color:var(--accent); }
+  .rule { width:64px; height:4px; background:var(--accent); margin:32px 0 24px; }
+  p.lead { color:var(--muted); font-size:clamp(16px, 2.2vw, 20px); max-width:560px; }
+  a.contact {
+    display:inline-block; align-self:flex-start; margin-top:40px; padding:14px 28px;
+    border:2px solid var(--accent); border-radius:999px;
+    color:var(--fg); text-decoration:none; font-weight:600;
+  }
+  a.contact:hover { background:var(--accent); color:var(--bg); }
+  footer { color:var(--muted); font-size:13px; line-height:1.6; }
+</style>
+</head>
+<body>
+  <header><div class="mark"><span>S</span>payz</div></header>
+  <main>
+    <h1><span>Something big</span><br>is coming.</h1>
+    <div class="rule"></div>
+    <p class="lead">Do you want to contribute to sovereign access to space and solve the launch gap?</p>
+    <a class="contact" href="mailto:tobias@spayz.space">Contact us</a>
+  </main>
+  <footer>
+    Spayz AG · Platz 10 · 6039 Root D4 · Switzerland · CHE-199.786.479
+  </footer>
+</body>
+</html>
